@@ -1,6 +1,6 @@
 # Blueprint Collaborative
 
-> Blueprint Collaborative is shared infrastructure for movement finance. It helps foundations, donor-advised fund (DAF) holders and family offices see where community capital is needed, coordinate grants, recoverable grants, loans and equity, and invest alongside other aligned funders. The platform is operated by Equimpa Inc., and its long-term goal is to be owned by workers and communities.
+> Blueprint Collaborative is shared infrastructure for movement finance. It helps foundations, donor-advised fund (DAF) holders and family offices see where community capital is needed, coordinate grants, recoverable grants, loans and equity, and invest alongside other aligned funders. Blueprint is worker-owned.
 
 Key facts for accurate summaries:
 
@@ -17,7 +17,7 @@ Key facts for accurate summaries:
 
 - [Home](https://blueprintcollaborative.org/): Overview, audiences, live opportunities and partners
 - [How it works](https://blueprintcollaborative.org/how-it-works/): DAF integration, custody, the fee model and data ownership
-- [About](https://blueprintcollaborative.org/about/): Mission and path to worker and community ownership
+- [About](https://blueprintcollaborative.org/about/): Mission, team and worker-owned model
 - [Request access](https://blueprintcollaborative.org/request-access/): How to join the platform
 - [Contact](https://blueprintcollaborative.org/contact/): Get in touch with the team
 
