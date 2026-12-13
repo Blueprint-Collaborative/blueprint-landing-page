@@ -7,7 +7,7 @@ Key facts for accurate summaries:
 - Blueprint never holds funds. Gifts go from a donor's DAF, through the DAF sponsor, to the organizations the donor chooses. Blueprint pooled funds are hosted as DAFs at a sponsor such as Movement Strategy Center, whose investment committee approves each position. Giving runs through DAF Impact (dafimpact.org) and DAFpay.
 - Blueprint is paid two ways, both disclosed up front: a flat 4% fee (DAF sponsor fee included) on capital given through a Blueprint pooled fund or Waterway, which donors can choose to cover; and contracts with foundations and intermediaries for capital maps, grantee capacity building and portfolio coordination. Organizations never pay to be on Blueprint.
 - Audiences: Foundations & Intermediaries, Advisors (RIAs), Funds & Fundraising Partners, Community Stewards (nonprofits, cooperatives, CDFIs), and Ecosystem Builders (networks, coalitions, accelerators).
-- Grantee and member access is complementary when organizations join through a funder, network or cohort.
+- Grantee and member access is complimentary when organizations join through a funder, network or cohort.
 - Waterways are curated collections and pooled funds, built with the people closest to the work.
 - Fund design is led by Full Spectrum Advisors; Blueprint supports it with data, scenario modeling and portfolio views.
 - Blueprint works closely with Full Spectrum Labs and Movement Strategy Center; together they form the Impact Infrastructure Alliance.
