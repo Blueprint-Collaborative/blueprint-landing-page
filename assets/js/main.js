@@ -13,16 +13,11 @@ var NAV_HTML = `<nav>
         <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4l4 4 4-4"/></svg>
       </button>
       <div class="nav-dropdown" id="dd-serve">
-        <div class="nav-dropdown-label">Capital Stewards</div>
-        <a href="/investors/"><span class="dd-title">Investors &amp; Foundations</span><span class="dd-sub">DAFs, family offices, individual investors</span></a>
-        <a href="/advisors/"><span class="dd-title">Advisors</span><span class="dd-sub">RIA's &amp; impact advisors</span></a>
-        <a href="/fund-managers/"><span class="dd-title">Fund Managers</span><span class="dd-sub">Impact funds &amp; movement finance vehicles</span></a>
-        <hr>
-        <div class="nav-dropdown-label">Community</div>
+        <a href="/foundations/"><span class="dd-title">Foundations &amp; Intermediaries</span><span class="dd-sub">Capital maps, grantee cohorts, portfolio coordination</span></a>
+        <a href="/advisors/"><span class="dd-title">Advisors</span><span class="dd-sub">Put client DAFs to work in community</span></a>
+        <a href="/funds/"><span class="dd-title">Funds &amp; Fundraising Partners</span><span class="dd-sub">Raise from DAF holders</span></a>
         <a href="/community-stewards/"><span class="dd-title">Community Stewards</span><span class="dd-sub">Nonprofits, cooperatives &amp; CDFIs</span></a>
-        <hr>
-        <div class="nav-dropdown-label">Networks</div>
-        <a href="/ecosystem-builders/"><span class="dd-title">Ecosystem Builders</span><span class="dd-sub">Networks, Coalitions &amp; Advocacy Orgs</span></a>
+        <a href="/ecosystem-builders/"><span class="dd-title">Ecosystem Builders</span><span class="dd-sub">Networks, coalitions &amp; accelerators</span></a>
       </div>
     </li>
     <li>
@@ -31,7 +26,7 @@ var NAV_HTML = `<nav>
         <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4l4 4 4-4"/></svg>
       </button>
       <div class="nav-dropdown" id="dd-resources">
-        <a href="/capital-spectrum-guide/"><span class="dd-title">Capital Spectrum Guide</span><span class="dd-sub">Explore the framework</span></a>
+        <a href="/capital-spectrum-guide/"><span class="dd-title">Capital Spectrum Guide</span><span class="dd-sub">The full range of capital, explained</span></a>
         <a href="/thrive-metrics/"><span class="dd-title">Thrive Metrics</span><span class="dd-sub">Community-defined measurement framework</span></a>
         <a href="/community-wealth-charter/"><span class="dd-title">Community Wealth Charter</span><span class="dd-sub">Ownership written into the cap table</span></a>
         <a href="/security-privacy/"><span class="dd-title">Security &amp; Privacy</span><span class="dd-sub">Our trust and data practices</span></a>
@@ -39,16 +34,17 @@ var NAV_HTML = `<nav>
       </div>
     </li>
     <li><a href="/how-it-works/">How it works</a></li>
+    <li><a href="/waterways/">Waterways</a></li>
     <li><a href="/convenings/">Convenings</a></li>
     <li><a href="/about/">About</a></li>
     <li class="mobile-nav-footer">
       <a href="https://investor.blueprintcollaborative.org/organizations" class="mobile-nav-login-link">Log in</a>
-      <a href="/request-access/" class="mobile-nav-cta">Request access</a>
+      <a href="/request-access/" class="mobile-nav-cta">Work with us</a>
     </li>
   </ul>
   <div class="nav-actions">
     <a href="https://investor.blueprintcollaborative.org/organizations" class="btn-ghost nav-login-desktop">Log in</a>
-    <a href="/request-access/" class="btn-primary nav-request-desktop">Request access</a>
+    <a href="/request-access/" class="btn-primary nav-request-desktop">Work with us</a>
     <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" onclick="toggleMobileNav()">
       <span></span><span></span><span></span>
     </button>

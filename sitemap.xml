@@ -2,82 +2,82 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://blueprintcollaborative.org/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/how-it-works/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://blueprintcollaborative.org/waterways/</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/convenings/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://blueprintcollaborative.org/investors/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <loc>https://blueprintcollaborative.org/foundations/</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://blueprintcollaborative.org/fund-managers/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <loc>https://blueprintcollaborative.org/funds/</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/community-stewards/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/advisors/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/ecosystem-builders/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/about/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/capital-spectrum-guide/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/thrive-metrics/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/community-wealth-charter/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/request-access/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/contact/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://blueprintcollaborative.org/security-privacy/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://blueprintcollaborative.org/live-opportunity-request/</loc>
-    <lastmod>2026-08-31</lastmod>
-    <priority>0.3</priority>
   </url>
 </urlset>

@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Request Access — Blueprint Collaborative</title>
-<meta name="description" content="Request access to Blueprint. We review every request to make sure the platform is a good fit, and follow up within 2–3 business days.">
+<title>Work With Us — Blueprint Collaborative</title>
+<meta name="description" content="Tell us how you'd like to work with Blueprint. We review every request and reply within 2–3 business days.">
 <link rel="canonical" href="https://blueprintcollaborative.org/request-access/">
 <link rel="icon" type="image/png" href="/assets/images/favicon-blueprint.png">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Blueprint Collaborative">
-<meta property="og:title" content="Request Access — Blueprint Collaborative">
-<meta property="og:description" content="Request access to Blueprint. We review every request to make sure the platform is a good fit, and follow up within 2–3 business days.">
+<meta property="og:title" content="Work With Us — Blueprint Collaborative">
+<meta property="og:description" content="Tell us how you'd like to work with Blueprint. We review every request and reply within 2–3 business days.">
 <meta property="og:url" content="https://blueprintcollaborative.org/request-access/">
 <meta property="og:image" content="https://blueprintcollaborative.org/assets/images/og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Blueprint Collaborative — capital flows where community leads the way">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Request Access — Blueprint Collaborative">
-<meta name="twitter:description" content="Request access to Blueprint. We review every request to make sure the platform is a good fit, and follow up within 2–3 business days.">
+<meta name="twitter:title" content="Work With Us — Blueprint Collaborative">
+<meta name="twitter:description" content="Tell us how you'd like to work with Blueprint. We review every request and reply within 2–3 business days.">
 <meta name="twitter:image" content="https://blueprintcollaborative.org/assets/images/og-card.jpg">
 
 
@@ -34,9 +34,9 @@
 
 <section class="request-hero">
   <div class="request-hero-inner">
-    <div class="request-eyebrow">Request access</div>
-    <h1 class="request-headline">Tell us a bit about<br><em>where you're coming from.</em></h1>
-    <p class="request-sub">We review every request to make sure Blueprint is a good fit. We'll follow up within 2–3 business days.</p>
+    <div class="request-eyebrow">Work with us</div>
+    <h1 class="request-headline">Tell us how you'd like<br><em>to work together.</em></h1>
+    <p class="request-sub">We work with a small number of partners at a time and review every request. We'll reply within 2–3 business days.</p>
   </div>
 </section>
 
@@ -63,15 +63,40 @@
         </div>
 
         <div class="form-group">
-          <label class="form-label" for="field-type">I want to join as a <span>*</span></label>
+          <label class="form-label" for="field-type">I'm reaching out as a <span>*</span></label>
           <select class="form-select" id="field-type" name="org_type" required>
-            <option value="" disabled selected>Select your role</option>
-            <option value="Fund Manager">Fund Manager</option>
-            <option value="Advisor">Advisor</option>
-            <option value="Investor or Foundation">Investor or Foundation</option>
-            <option value="DAF provider">DAF provider</option>
-            <option value="Community Steward">Community Steward</option>
-            <option value="Ecosystem Builder">Ecosystem Builder</option>
+            <option value="" disabled selected>Select one</option>
+            <option value="Foundation or intermediary">Foundation or intermediary</option>
+            <option value="Fund or fundraising partner">Fund or fundraising partner</option>
+            <option value="Investment advisor (RIA)">Investment advisor (RIA)</option>
+            <option value="DAF holder or donor">DAF holder or donor</option>
+            <option value="Community steward">Community steward</option>
+            <option value="Network, coalition or accelerator">Network, coalition or accelerator</option>
+            <option value="DAF sponsor">DAF sponsor</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="field-looking">What are you looking for?</label>
+          <select class="form-select" id="field-looking" name="looking_for">
+            <option value="" selected>Select one</option>
+            <option value="Capital map">Capital map</option>
+            <option value="Grantee capacity building">Grantee capacity building</option>
+            <option value="Portfolio coordination">Portfolio coordination</option>
+            <option value="Raising DAF capital">Raising DAF capital</option>
+            <option value="Giving through a Waterway">Giving through a Waterway</option>
+            <option value="A convening">A convening</option>
+            <option value="Something else">Something else</option>
+          </select>
+        </div>
+
+        <div class="form-group" id="daf-group" hidden>
+          <label class="form-label" for="field-daf">Does your organization accept DAF grants?</label>
+          <select class="form-select" id="field-daf" name="accepts_daf">
+            <option value="" selected>Select one</option>
+            <option value="Yes">Yes</option>
+            <option value="Not yet">Not yet</option>
+            <option value="Not sure">Not sure</option>
           </select>
         </div>
 
@@ -79,21 +104,21 @@
 
         <div class="form-group" style="margin-bottom:0;">
           <label class="form-label" for="field-notes">Anything you'd like us to know</label>
-          <textarea class="form-textarea" id="field-notes" name="notes" placeholder="Tell us about your work, what you're hoping to do on Blueprint, or any questions you have…"></textarea>
+          <textarea class="form-textarea" id="field-notes" name="notes" placeholder="Tell us about your work and what you're hoping to do with Blueprint…"></textarea>
         </div>
 
         <hr class="form-divider">
 
-        <button type="submit" class="form-submit">Send request</button>
-        <p class="form-note">We typically respond within 2–3 business days.</p>
+        <button type="submit" class="form-submit">Send</button>
+        <p class="form-note">We typically reply within 2–3 business days.</p>
 
       </form>
     </div>
 
     <div class="form-success" id="form-success">
       <div class="success-icon">✓</div>
-      <h2 class="success-title">Request received.</h2>
-      <p class="success-body">Thanks for reaching out. We'll review your request and be in touch within 2–3 business days.</p>
+      <h2 class="success-title">Thanks, we've got it.</h2>
+      <p class="success-body">We'll review what you shared and be in touch within 2–3 business days.</p>
     </div>
 
   </div>
@@ -103,15 +128,19 @@
   <div class="footer-top">
     <div>
       <div class="footer-brand"><img src="/assets/images/blueprint-logo.webp" alt="Blueprint" height="48" style="display:block;margin-bottom:4px;"></div>
-      <p class="footer-tagline">Integrated capital for movement finance. Built on community ownership, transparent capital, and the new economy.</p>
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.06em;color:rgba(4,18,46,0.3);">A worker-owned company</div>
+      <p class="footer-tagline">Worker-owned infrastructure for movement finance.</p>
+      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.06em;line-height:1.8;color:rgba(4,18,46,0.4);">
+        Governed by our <a href="/community-wealth-charter/" style="color:inherit;">Community Wealth Charter</a><br>
+        A member of the <a href="https://impactinfrastructure.org" style="color:inherit;">Impact Infrastructure Alliance</a>
+      </div>
     </div>
     <div>
       <div class="footer-col-title">Platform</div>
       <ul class="footer-links">
-        <li><a href="/request-access/">Request access</a></li>
+        <li><a href="/request-access/">Work with us</a></li>
         <li><a href="https://investor.blueprintcollaborative.org/organizations">Log in</a></li>
         <li><a href="/how-it-works/">How it works</a></li>
+        <li><a href="/waterways/">Waterways</a></li>
         <li><a href="/convenings/">Convenings</a></li>
         <li><a href="/about/">About</a></li>
       </ul>
@@ -119,9 +148,9 @@
     <div>
       <div class="footer-col-title">Who we serve</div>
       <ul class="footer-links">
-        <li><a href="/investors/">Capital Stewards</a></li>
+        <li><a href="/foundations/">Foundations &amp; Intermediaries</a></li>
         <li><a href="/advisors/">Advisors</a></li>
-        <li><a href="/fund-managers/">Fund Managers</a></li>
+        <li><a href="/funds/">Funds &amp; Fundraising Partners</a></li>
         <li><a href="/community-stewards/">Community Stewards</a></li>
         <li><a href="/ecosystem-builders/">Ecosystem Builders</a></li>
       </ul>
@@ -151,6 +180,23 @@
   const formWrap = document.getElementById('request-form-wrap');
   const successPanel = document.getElementById('form-success');
   const submitBtn = form.querySelector('button[type="submit"]');
+  const typeSelect = document.getElementById('field-type');
+  const lookingSelect = document.getElementById('field-looking');
+  const dafGroup = document.getElementById('daf-group');
+  const dafSelect = document.getElementById('field-daf');
+  const DAF_ROLES = ['Fund or fundraising partner', 'Community steward'];
+
+  function syncDafQuestion() {
+    const show = DAF_ROLES.indexOf(typeSelect.value) !== -1;
+    dafGroup.hidden = !show;
+    if (!show) dafSelect.value = '';
+  }
+  typeSelect.addEventListener('change', syncDafQuestion);
+
+  // Links like /request-access/?interest=waterway preselect what the visitor is after.
+  const INTERESTS = { waterway: 'Giving through a Waterway', convening: 'A convening' };
+  const interest = INTERESTS[new URLSearchParams(window.location.search).get('interest')];
+  if (interest) lookingSelect.value = interest;
 
   form.addEventListener('submit', async function(e) {
     e.preventDefault();
@@ -182,8 +228,15 @@
       email: email,
       organization: document.getElementById('field-org').value.trim(),
       role: type,
-      notes: document.getElementById('field-notes').value.trim(),
-      source: 'Blueprint Landing Page'
+      notes: [
+        'Looking for: ' + (lookingSelect.value || '—'),
+        dafGroup.hidden ? null : 'Accepts DAF grants: ' + (dafSelect.value || '—'),
+        '',
+        document.getElementById('field-notes').value.trim() || '(no message)'
+      ].filter(function (line) { return line !== null; }).join('\n'),
+      looking_for: lookingSelect.value,
+      accepts_daf: dafGroup.hidden ? '' : dafSelect.value,
+      source: 'Blueprint Landing Page — Work with us'
     };
 
     try {
@@ -217,7 +270,7 @@
     } catch (err) {
       console.error('[Request Access] Submit failed', err);
       alert('We could not send your request right now. Please try again in a minute.');
-      submitBtn.textContent = 'Send request';
+      submitBtn.textContent = 'Send';
       submitBtn.disabled = false;
       return;
     }

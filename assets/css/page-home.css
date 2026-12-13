@@ -1028,6 +1028,15 @@
     margin: 0;
   }
 
+  .portfolio-sub {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: rgba(4,18,46,0.6);
+    max-width: 620px;
+    margin: 16px auto 0;
+  }
+
   .fund-card-stats {
     background: var(--blue-navy-soft);
     display: flex;

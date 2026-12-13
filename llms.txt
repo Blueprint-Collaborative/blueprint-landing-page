@@ -1,50 +1,53 @@
 # Blueprint Collaborative
 
-> Blueprint Collaborative is shared infrastructure for movement finance. It helps foundations, donor-advised fund (DAF) holders and family offices see where community capital is needed, coordinate grants, recoverable grants, loans and equity, and invest alongside other aligned funders. Blueprint is worker-owned.
+> Blueprint Collaborative is worker-owned infrastructure for movement finance. It builds the mechanism that lets philanthropic and catalytic capital reach community stewards: capital maps, grantee capital strategies, curated Waterways, pooled funds and donor-advised fund (DAF) giving.
 
 Key facts for accurate summaries:
 
-- Blueprint is a coordination layer, not a custodian. It integrates with existing DAF providers (e.g. Fidelity Charitable, Schwab, community foundations). Grants move directly from the DAF provider to recipient organizations, and Blueprint never holds the money.
-- Revenue comes only from a platform fee paid by subscribers. Blueprint does not take a percentage of grants and does not charge recipient nonprofits, cooperatives or CDFIs.
-- Users own their giving data and can take it with them if they leave.
-- "Capital Stewards" are funders (foundations, DAF holders, family offices). "Community Stewards" are the communities and organizations that define capital needs.
-- "Blended capital" means pairing capital types (grants, recoverable grants, loans, equity) so each is used for its intended purpose.
-- How it works: communities define needs → fund managers build aligned portfolios → funders coordinate across capital types → outcomes and recovered capital are reinvested.
-- Blueprint is committed to "shared value, not extracted value." Its own Community Wealth Charter sets an ownership floor and a defined exit-to-community window.
-- The platform is built on Xučyun, unceded Lisjan Ohlone land (Bay Area, California).
+- Blueprint never holds funds. Gifts go from a donor's DAF, through the DAF sponsor, to the organizations the donor chooses. Blueprint pooled funds are hosted as DAFs at a sponsor such as Movement Strategy Center, whose investment committee approves each position. Giving runs through DAF Impact and DAFpay.
+- Blueprint is paid two ways, both disclosed up front: a flat 4% fee (DAF sponsor fee included) on capital given through a Blueprint pooled fund or Waterway, which donors can choose to cover; and contracts with foundations and intermediaries for capital maps, grantee capacity building and portfolio coordination, with multi-year engagements starting at $50,000. Organizations never pay to be on Blueprint.
+- Audiences: Foundations & Intermediaries, Advisors (RIAs), Funds & Fundraising Partners, Community Stewards (nonprofits, cooperatives, CDFIs), and Ecosystem Builders (networks, coalitions, accelerators).
+- Grantee and member access is complementary when organizations join through a funder, network or cohort.
+- Waterways are curated collections and pooled funds, built with the people closest to the work.
+- Fund design is led by Full Spectrum Advisors; Blueprint supports it with data, scenario modeling and portfolio views.
+- Blueprint works closely with Full Spectrum Labs and Movement Strategy Center; together they form the Impact Infrastructure Alliance.
+- Blueprint is worker-owned and governed by its Community Wealth Charter.
+- Users own their giving data and can take it with them if they leave. Blueprint never collects bank account details.
+- Built on Xučyun, unceded Lisjan Ohlone land (Bay Area, California).
 
 ## Core pages
 
-- [Home](https://blueprintcollaborative.org/): Overview, audiences, live opportunities and partners
-- [How it works](https://blueprintcollaborative.org/how-it-works/): DAF integration, custody, the fee model and data ownership
-- [About](https://blueprintcollaborative.org/about/): Mission, team and worker-owned model
-- [Request access](https://blueprintcollaborative.org/request-access/): How to join the platform
-- [Contact](https://blueprintcollaborative.org/contact/): Get in touch with the team
+- [Home](https://blueprintcollaborative.org/): Overview, audiences, how capital flows, proof points and Waterways
+- [How it works](https://blueprintcollaborative.org/how-it-works/): The path of a gift, how Blueprint is paid, and our commitments
+- [Waterways](https://blueprintcollaborative.org/waterways/): Curated collections and pooled funds, and how to give from a DAF
+- [About](https://blueprintcollaborative.org/about/): Mission, ownership, team and partners
+- [Work with us](https://blueprintcollaborative.org/request-access/): Tell us how you'd like to work together
+- [Contact](https://blueprintcollaborative.org/contact/): General questions and press
 
 ## Who it's for
 
-- [Capital Stewards](https://blueprintcollaborative.org/investors/): Foundations, DAF holders and family offices deploying blended capital
-- [Advisors](https://blueprintcollaborative.org/advisors/): Philanthropic and wealth advisors supporting clients' community investments
-- [Fund Managers](https://blueprintcollaborative.org/fund-managers/): Managers building portfolios aligned with community-defined needs
-- [Community Stewards](https://blueprintcollaborative.org/community-stewards/): Communities and organizations making their capital needs visible to funders
-- [Ecosystem Builders](https://blueprintcollaborative.org/ecosystem-builders/): Networks and intermediaries that strengthen the movement-finance ecosystem
+- [Foundations & Intermediaries](https://blueprintcollaborative.org/foundations/): Capital maps, grantee cohorts and portfolio coordination
+- [Advisors](https://blueprintcollaborative.org/advisors/): Pooled offerings for client DAFs and a client portal under the firm's name
+- [Funds & Fundraising Partners](https://blueprintcollaborative.org/funds/): Raising from DAF holders through pooled funds and Waterways
+- [Community Stewards](https://blueprintcollaborative.org/community-stewards/): Profiles, capital strategies, a CRM and DAF payment readiness
+- [Ecosystem Builders](https://blueprintcollaborative.org/ecosystem-builders/): Ecosystem maps, network-curated Waterways and cohort training
+
+## Waterways
+
+- [Liberated Futures Fund](https://blueprintcollaborative.org/waterways/#liberated-futures-fund): Patient, flexible grant capital
+- [Hawaiʻi Landback Waterway](https://blueprintcollaborative.org/waterways/#hawaii-landback): Curated with ʻĀina Aloha Economic Futures
+- [PSEF Revolving Loan Fund](https://blueprintcollaborative.org/waterways/#psef-revolving-loan-fund): Loan capital for community solar, $10M fund goal
+- [IKIAM Ecological Reserve](https://blueprintcollaborative.org/waterways/#ikiam-ecological-reserve): Indigenous-led conservation, $200K capital need, 213 hectares
+- [Puerto Rico Waterway](https://blueprintcollaborative.org/waterways/#puerto-rico): Coming soon
 
 ## Frameworks and resources
 
-- [Capital Spectrum Guide](https://blueprintcollaborative.org/capital-spectrum-guide/): Capital types from grants to equity, when each fits, and how to blend them across operational and project needs
-- [Thrive Metrics](https://blueprintcollaborative.org/thrive-metrics/): Community-led framework for measuring investments against three entitlements: security of life, stability and belonging in place, and collective prosperity (with Berkeley and East Oakland examples)
-- [Community Wealth Charter](https://blueprintcollaborative.org/community-wealth-charter/): Legal framework for building worker and community equity into a company from its founding, including Blueprint's own charter
-- [Convenings](https://blueprintcollaborative.org/convenings/): Turning a gathering into a fundraising pipeline by preparing needs beforehand, getting commitments at the event and tracking capital afterward
-
-## Live opportunities
-
-- [Liberated Futures Fund](https://blueprintcollaborative.org/live-opportunity-request/?opportunity=liberated-futures-fund): Patient grant capital with a multi-year commitment
-- [Community Wealth Fund I](https://blueprintcollaborative.org/live-opportunity-request/?opportunity=community-wealth-fund-i): Equity, with terms available to verified investors
-- [IKIAM Ecological Reserve](https://blueprintcollaborative.org/live-opportunity-request/?opportunity=ikiam-ecological-reserve): Blended grant and recoverable grant, $200K capital need, 213 hectares
-- [HLF Community Investment Portfolio](https://blueprintcollaborative.org/live-opportunity-request/?opportunity=hlf-community-investment-portfolio): Blended capital across three opportunities, with an active capital call
-- [PSEF Revolving Loan Fund](https://blueprintcollaborative.org/live-opportunity-request/?opportunity=psef-revolving-loan-fund): Loan and grant capital, $10M fund goal, 37 member organizations
+- [Capital Spectrum Guide](https://blueprintcollaborative.org/capital-spectrum-guide/): Capital types from grants to equity, and philanthropic investment
+- [Thrive Metrics](https://blueprintcollaborative.org/thrive-metrics/): Full Spectrum Labs' community-defined measurement framework
+- [Community Wealth Charter](https://blueprintcollaborative.org/community-wealth-charter/): Ownership written into the cap table
+- [Convenings](https://blueprintcollaborative.org/convenings/): Turning a gathering into a funding cycle with a Waterway built for the event
 
 ## Optional
 
-- [Security & Privacy](https://blueprintcollaborative.org/security-privacy/): Data security and privacy practices
+- [Security & Privacy](https://blueprintcollaborative.org/security-privacy/): Data, payment and security practices
 - [Platform login](https://investor.blueprintcollaborative.org/organizations): Signed-in platform for existing users (not publicly readable)
