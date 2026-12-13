@@ -42,7 +42,7 @@ Give from a DAF through DAF Impact (https://dafimpact.org/funds).
 
 ## Frameworks and resources
 
-- [Capital Spectrum Guide](https://blueprintcollaborative.org/capital-spectrum-guide/): Capital types from grants to equity, and philanthropic investment
+- [Capital Spectrum Guide](https://blueprintcollaborative.org/capital-spectrum-guide/): Capital types from grants to equity, philanthropic investment, and operational, project and fund capital needs
 - [Thrive Metrics](https://blueprintcollaborative.org/thrive-metrics/): Full Spectrum Labs' community-defined measurement framework
 - [Community Wealth Charter](https://blueprintcollaborative.org/community-wealth-charter/): Ownership written into the cap table
 - [Convenings](https://blueprintcollaborative.org/convenings/): Turning a gathering into a funding cycle with a Waterway built for the event
