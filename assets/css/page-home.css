@@ -1403,3 +1403,16 @@
   .portfolio-grid .fund-card-stats { grid-column: 1 / -1; }
 }
 .fund-steward { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.6; color: rgba(4,18,46,0.45); margin: -4px 0 12px; }
+
+/* Hero intro: readable over the photo. */
+.hero .hero-sub {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.65;
+  max-width: 600px;
+  text-shadow: 0 1px 12px rgba(4, 18, 46, 0.65);
+}
+@media (max-width: 640px) {
+  .hero .hero-sub { font-size: 16px; }
+}
