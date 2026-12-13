@@ -1398,7 +1398,8 @@
   .cta-section { padding: 72px 24px; }
   }
 
-/* Four Waterway cards plus "See all": let the last card fill the row. */
+/* "See all Waterways" fills its own row under the fund cards. */
 @media (min-width: 641px) {
-  .portfolio-grid .fund-card-stats { grid-column: span 2; }
+  .portfolio-grid .fund-card-stats { grid-column: 1 / -1; }
 }
+.fund-steward { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.6; color: rgba(4,18,46,0.45); margin: -4px 0 12px; }

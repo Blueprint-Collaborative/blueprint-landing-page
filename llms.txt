@@ -4,7 +4,7 @@
 
 Key facts for accurate summaries:
 
-- Blueprint never holds funds. Gifts go from a donor's DAF, through the DAF sponsor, to the organizations the donor chooses. Blueprint pooled funds are hosted as DAFs at a sponsor such as Movement Strategy Center, whose investment committee approves each position. Giving runs through DAF Impact and DAFpay.
+- Blueprint never holds funds. Gifts go from a donor's DAF, through the DAF sponsor, to the organizations the donor chooses. Blueprint pooled funds are hosted as DAFs at a sponsor such as Movement Strategy Center, whose investment committee approves each position. Giving runs through DAF Impact (dafimpact.org) and DAFpay.
 - Blueprint is paid two ways, both disclosed up front: a flat 4% fee (DAF sponsor fee included) on capital given through a Blueprint pooled fund or Waterway, which donors can choose to cover; and contracts with foundations and intermediaries for capital maps, grantee capacity building and portfolio coordination, with multi-year engagements starting at $50,000. Organizations never pay to be on Blueprint.
 - Audiences: Foundations & Intermediaries, Advisors (RIAs), Funds & Fundraising Partners, Community Stewards (nonprofits, cooperatives, CDFIs), and Ecosystem Builders (networks, coalitions, accelerators).
 - Grantee and member access is complementary when organizations join through a funder, network or cohort.
@@ -34,10 +34,13 @@ Key facts for accurate summaries:
 
 ## Waterways
 
-- [Liberated Futures Fund](https://blueprintcollaborative.org/waterways/#liberated-futures-fund): Patient, flexible grant capital
+Give from a DAF through DAF Impact (https://dafimpact.org/funds).
+
+- [Full Spectrum Impact Fund](https://dafimpact.org/fund/full-spectrum-impact-fund): Community-advised grants and recoverable capital across several community-focused strategies
+- [Liberated Futures Impact Fund](https://dafimpact.org/fund/liberated-futures-impact-fund): Revolving portfolio of recoverable grants, non-extractive loans and mission-aligned equity
+- [Liberated Futures Fund](https://dafimpact.org/fund/liberated-futures-fund): Grant-only portfolio supporting 24 organizations
 - [Hawaiʻi Landback Waterway](https://blueprintcollaborative.org/waterways/#hawaii-landback): Curated with ʻĀina Aloha Economic Futures
-- [PSEF Revolving Loan Fund](https://blueprintcollaborative.org/waterways/#psef-revolving-loan-fund): Loan capital for community solar, $10M fund goal
-- [IKIAM Ecological Reserve](https://blueprintcollaborative.org/waterways/#ikiam-ecological-reserve): Indigenous-led conservation, $200K capital need, 213 hectares
+- [PSEF Revolving Loan Fund](https://blueprintcollaborative.org/waterways/#psef-revolving-loan-fund): Loan capital for community solar
 
 ## Frameworks and resources
 
