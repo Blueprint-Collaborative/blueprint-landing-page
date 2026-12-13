@@ -1416,3 +1416,6 @@
 @media (max-width: 640px) {
   .hero .hero-sub { font-size: 16px; }
 }
+/* Keep each Waterway card's link on the same baseline. */
+.portfolio-grid .fund-card:not(.fund-card-stats) { display: flex; flex-direction: column; }
+.portfolio-grid .fund-card:not(.fund-card-stats) .fund-card-footer { margin-top: auto; }
