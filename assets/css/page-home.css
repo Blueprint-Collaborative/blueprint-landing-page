@@ -1397,3 +1397,8 @@
 
   .cta-section { padding: 72px 24px; }
   }
+
+/* Four Waterway cards plus "See all": let the last card fill the row. */
+@media (min-width: 641px) {
+  .portfolio-grid .fund-card-stats { grid-column: span 2; }
+}
