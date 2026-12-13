@@ -6,10 +6,10 @@ Key facts for accurate summaries:
 
 - Blueprint never holds funds. Gifts go from a donor's DAF, through the DAF sponsor, to the organizations the donor chooses. Blueprint pooled funds are hosted as DAFs at a sponsor such as Movement Strategy Center, whose investment committee approves each position. Giving runs through DAF Impact (dafimpact.org) and DAFpay.
 - Blueprint is paid two ways, both disclosed up front: a flat 4% fee (DAF sponsor fee included) on capital given through a Blueprint pooled fund or Waterway, which donors can choose to cover; and contracts with foundations and intermediaries for capital maps, grantee capacity building and portfolio coordination. Organizations never pay to be on Blueprint.
-- Audiences: Foundations & Intermediaries, Advisors (RIAs), Funds & Fundraising Partners, Community Stewards (nonprofits, cooperatives, CDFIs), and Ecosystem Builders (networks, coalitions, accelerators).
+- Audiences: Foundations, Advisors (RIAs), Funds & Fundraising Partners, Community Stewards (nonprofits, cooperatives, CDFIs), and Ecosystem Builders (networks, coalitions, accelerators).
 - Grantee and member access is complimentary when organizations join through a funder, network or cohort.
 - Waterways are curated collections and pooled funds, built with the people closest to the work.
-- Fund design is led by Full Spectrum Advisors; Blueprint supports it with data, scenario modeling and portfolio views.
+- When foundations and funds design a new fund, Blueprint supports it with data, scenario modeling and portfolio views.
 - Blueprint works closely with Full Spectrum Labs and Movement Strategy Center; together they form the Impact Infrastructure Alliance.
 - Blueprint is worker-owned and governed by its Community Wealth Charter.
 - Users own their giving data and can take it with them if they leave. Blueprint never collects bank account details.
@@ -26,7 +26,7 @@ Key facts for accurate summaries:
 
 ## Who it's for
 
-- [Foundations & Intermediaries](https://blueprintcollaborative.org/foundations/): Capital maps, grantee cohorts and portfolio coordination
+- [Foundations](https://blueprintcollaborative.org/foundations/): Capital maps, grantee cohorts and portfolio coordination
 - [Advisors](https://blueprintcollaborative.org/advisors/): Pooled offerings for client DAFs and a client portal under the firm's name
 - [Funds & Fundraising Partners](https://blueprintcollaborative.org/funds/): Raising from DAF holders through pooled funds and Waterways
 - [Community Stewards](https://blueprintcollaborative.org/community-stewards/): Profiles, capital strategies, a CRM and DAF payment readiness

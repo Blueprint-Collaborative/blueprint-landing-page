@@ -13,7 +13,7 @@ var NAV_HTML = `<nav>
         <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4l4 4 4-4"/></svg>
       </button>
       <div class="nav-dropdown" id="dd-serve">
-        <a href="/foundations/"><span class="dd-title">Foundations &amp; Intermediaries</span><span class="dd-sub">Capital maps, grantee cohorts, portfolio coordination</span></a>
+        <a href="/foundations/"><span class="dd-title">Foundations</span><span class="dd-sub">Capital maps, grantee cohorts, portfolio coordination</span></a>
         <a href="/advisors/"><span class="dd-title">Advisors</span><span class="dd-sub">Put client DAFs to work in community</span></a>
         <a href="/funds/"><span class="dd-title">Funds &amp; Fundraising Partners</span><span class="dd-sub">Raise from DAF holders</span></a>
         <a href="/community-stewards/"><span class="dd-title">Community Stewards</span><span class="dd-sub">Nonprofits, cooperatives &amp; CDFIs</span></a>
