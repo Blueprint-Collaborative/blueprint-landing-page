@@ -129,6 +129,13 @@
 }
 </style>
 
+<style>
+/* Closing paths: give, or build a Waterway. Buttons sit on the same line. */
+.wy-path { display: flex; flex-direction: column; align-items: flex-start; padding: 44px 40px; }
+.wy-path .bp-card-title { font-size: 32px; font-weight: 400; }
+.wy-path .bp-card-title em { font-style: italic; color: var(--blue-primary); }
+.wy-path .bp-card-body { margin-bottom: 28px; flex: 1; }
+</style>
 </head>
 <body>
 
@@ -205,20 +212,20 @@
 
 <section class="bp-section bp-section--white">
   <div class="bp-inner">
-    <div class="bp-head" style="margin-bottom:0;">
-      <div class="bp-label">How to give</div>
-      <h2 class="bp-title">Give from the DAF<br><em>you already have.</em></h2>
-      <p class="bp-body">Every Waterway can be given to through DAF Impact using DAFpay. You'll see the full fee, sponsor's share included, before you confirm, and you can choose to cover it.</p>
-      <div class="bp-mt"><a href="https://dafimpact.org/funds" class="bp-btn">Give through DAF Impact →</a></div>
+    <div class="bp-grid wy-paths">
+      <div class="bp-card wy-path">
+        <div class="bp-card-kicker">Give</div>
+        <h2 class="bp-card-title">Give from the DAF <em>you already have.</em></h2>
+        <p class="bp-card-body">Give to any Waterway through DAF Impact with DAFpay. You'll see the full fee, sponsor's share included, before you confirm, and you can choose to cover it.</p>
+        <a href="https://dafimpact.org/funds" class="bp-btn">Give through DAF Impact →</a>
+      </div>
+      <div class="bp-card wy-path">
+        <div class="bp-card-kicker">Build a Waterway</div>
+        <h2 class="bp-card-title">Have a place or purpose <em>that needs one?</em></h2>
+        <p class="bp-card-body">Foundations, networks and event hosts work with Blueprint to curate a Waterway for a region, a cohort or a convening.</p>
+        <a href="/request-access/" class="bp-btn bp-btn--ghost">Let's partner</a>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="bp-note">
-  <div class="bp-note-inner">
-    <div class="bp-label">Build a Waterway</div>
-    <p class="bp-note-text">Have a place or purpose that needs one? Foundations, networks and event hosts work with Blueprint to curate a Waterway for a region, a cohort or a convening.</p>
-    <a href="/request-access/" class="bp-btn">Let's partner</a>
   </div>
 </section>
 
