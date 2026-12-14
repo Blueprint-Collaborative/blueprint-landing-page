@@ -39,12 +39,12 @@ var NAV_HTML = `<nav>
     <li><a href="/about/">About</a></li>
     <li class="mobile-nav-footer">
       <a href="https://investor.blueprintcollaborative.org/organizations" class="mobile-nav-login-link">Log in</a>
-      <a href="/request-access/" class="mobile-nav-cta">Work with us</a>
+      <a href="/request-access/" class="mobile-nav-cta">Let's partner</a>
     </li>
   </ul>
   <div class="nav-actions">
     <a href="https://investor.blueprintcollaborative.org/organizations" class="btn-ghost nav-login-desktop">Log in</a>
-    <a href="/request-access/" class="btn-primary nav-request-desktop">Work with us</a>
+    <a href="/request-access/" class="btn-primary nav-request-desktop">Let's partner</a>
     <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" onclick="toggleMobileNav()">
       <span></span><span></span><span></span>
     </button>
