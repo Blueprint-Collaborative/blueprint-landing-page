@@ -114,3 +114,11 @@
 @media (min-width: 641px) {
   .page-hero .hero-ctas { justify-content: flex-start; }
 }
+
+/* Whole Waterway card is clickable: the card's one link stretches over it. */
+.bp-wcard { position: relative; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
+.bp-wcard .bp-link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.bp-wcard:hover { transform: translateY(-3px); box-shadow: 0 14px 36px rgba(4,18,46,0.08); border-color: rgba(7,58,160,0.22); }
+.bp-wcard:hover .bp-link { text-decoration: underline; }
+.bp-wcard .bp-link:focus-visible { outline: none; }
+.bp-wcard:has(.bp-link:focus-visible) { outline: 2px solid var(--blue-primary); outline-offset: 3px; }

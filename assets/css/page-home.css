@@ -1434,9 +1434,6 @@
 .portfolio-grid { max-width: 1100px; margin: 40px auto 0; gap: 16px; }
 .portfolio-grid .fund-card { border-radius: 10px; border: 1px solid rgba(7,58,160,0.1); padding: 36px 32px 32px; }
 .portfolio-grid .fund-card-footer { justify-content: flex-start; }
-.portfolio-more { text-align: center; margin-top: 40px; }
-.portfolio-more-link { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: var(--soil); text-decoration: none; padding: 13px 28px; border: 1px solid rgba(4,18,46,0.25); border-radius: 4px; transition: border-color 0.2s, background 0.2s; }
-.portfolio-more-link:hover { border-color: var(--soil); background: var(--mist); }
 
 /* In practice -> Waterways: both white, so close the stats band and halve the gap between them. */
 .bp-section.home-practice { padding-bottom: 56px; }
@@ -1447,7 +1444,6 @@
 .portfolio { background: var(--mist); padding-top: 96px; padding-bottom: 96px; }
 .bp-section.home-practice { padding-bottom: 96px; }
 .portfolio-grid .fund-card { background: var(--white); }
-.portfolio-more-link:hover { background: var(--white); }
 .cta-section { background: var(--blue-navy-soft); padding: 112px 48px; }
 .cta-section .section-label { color: var(--blue-bright) !important; }
 .cta-section .section-label::before { background: var(--blue-bright); }
@@ -1456,3 +1452,9 @@
 .cta-inner .section-body { color: rgba(255,255,255,0.75); }
 .cta-section .btn-hero-primary { background: var(--blue-bright); color: var(--soil); }
 .cta-section .btn-hero-primary:hover { background: #fff; color: var(--soil); }
+
+/* Whole Waterway card is clickable: the card's one link stretches over it. */
+.portfolio-grid .fund-card { cursor: pointer; }
+.portfolio-grid .fund-link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.portfolio-grid .fund-link:focus-visible { outline: none; }
+.portfolio-grid .fund-card:has(.fund-link:focus-visible) { outline: 2px solid var(--blue-primary); outline-offset: 3px; }
