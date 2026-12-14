@@ -417,3 +417,16 @@
 .cta-inner .section-body { color: rgba(255,255,255,0.75); }
 .cta-section .btn-hero-primary { background: var(--blue-bright); color: var(--soil); }
 .cta-section .btn-hero-primary:hover { background: #fff; color: var(--soil); }
+
+/* Mission: text only, centered, with the two principles side by side. */
+.about-story--solo { grid-template-columns: 1fr; min-height: 0; }
+.about-story--solo .about-story-content { padding: 104px 48px; align-items: center; text-align: center; }
+.about-story--solo .col-label { justify-content: center; }
+.about-story--solo .about-story-headline { max-width: 820px; }
+.about-story--solo .about-story-body { max-width: 680px; }
+.about-story--solo .story-points { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 880px; width: 100%; margin-top: 24px; text-align: left; }
+@media (max-width: 760px) {
+  .about-story--solo .about-story-content { padding: 64px 24px; }
+  .about-story--solo .story-points { grid-template-columns: 1fr; }
+}
+.about-story--solo .story-point { margin: 0; background: var(--white); border: 1px solid rgba(7,58,160,0.1); border-radius: 10px; padding: 28px 30px; }
