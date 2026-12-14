@@ -132,6 +132,11 @@
   color: var(--blue-dark, #04122e);
   margin-bottom: 16px;
 }
+/* Sit the grantee workspace right under the partner cards: same width, no double gap,
+   chips flush with the text above them. */
+.members-section { padding-top: 0; }
+.members-callout { max-width: 1100px; }
+.free-includes { padding-left: 0; padding-right: 0; padding-bottom: 0; }
 </style>
 
 </head>
@@ -184,7 +189,7 @@
   </div>
 </section>
 
-<section class="bp-section bp-section--white">
+<section class="bp-section bp-section--white" style="padding-bottom:32px;">
   <div class="bp-inner">
     <div class="bp-head">
       <div class="bp-label">In practice</div>
