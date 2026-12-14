@@ -26,9 +26,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Instrument+Sans:wght@300;400;500;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="/assets/css/base.css?v=20261214e">
-<link rel="stylesheet" href="/assets/css/page-home.css?v=20261214e">
-<link rel="stylesheet" href="/assets/css/blocks.css?v=20261214e">
+<link rel="stylesheet" href="/assets/css/base.css?v=20261214f">
+<link rel="stylesheet" href="/assets/css/page-home.css?v=20261214f">
+<link rel="stylesheet" href="/assets/css/blocks.css?v=20261214f">
 
 </head>
 <body>
@@ -70,13 +70,13 @@
     <!-- LEFT: kicker, headline, nav, switching content -->
     <div class="who-left">
       <div class="who-tabs-kicker">Who it's for</div>
-      <h2 class="who-tabs-headline" id="who-headline">Foundations</h2>
+      <h2 class="who-tabs-headline">Built for everyone<br><em>moving capital to community.</em></h2>
 
       <div class="who-tabs-nav">
         <button class="who-tab active" data-tab="0" data-long="Foundations" data-short="Foundations">Foundations</button>
         <button class="who-tab" data-tab="1" data-long="Advisors" data-short="Advisors">Advisors</button>
         <button class="who-tab" data-tab="2" data-long="Funds" data-short="Funds">Funds</button>
-        <button class="who-tab" data-tab="3" data-long="Communities" data-short="Communities">Communities</button>
+        <button class="who-tab" data-tab="3" data-long="Community Stewards" data-short="Stewards">Community Stewards</button>
         <button class="who-tab" data-tab="4" data-long="Ecosystem Builders" data-short="Networks">Ecosystem Builders</button>
       </div>
       <div class="who-tabs-select-wrap">
@@ -84,7 +84,7 @@
           <option value="0">Foundations</option>
           <option value="1">Advisors</option>
           <option value="2">Funds</option>
-          <option value="3">Communities</option>
+          <option value="3">Community Stewards</option>
           <option value="4">Ecosystem Builders</option>
         </select>
       </div>
@@ -97,7 +97,7 @@
             <li>Grantee capacity-building cohorts and capital strategies</li>
             <li>Portfolio coordination across grants, recoverable grants, loans and equity</li>
           </ul>
-          <a href="/foundations/" class="who-panel-cta" aria-label="Learn more about Blueprint for foundations">Learn more →</a>
+          <a href="/foundations/" class="who-panel-cta">Blueprint for foundations →</a>
         </div>
 
         <div class="who-panel" data-panel="1">
@@ -107,7 +107,7 @@
             <li>A client portal under your firm's name</li>
             <li>Reporting that fits alongside your client updates</li>
           </ul>
-          <a href="/advisors/" class="who-panel-cta" aria-label="Learn more about Blueprint for advisors">Learn more →</a>
+          <a href="/advisors/" class="who-panel-cta">Blueprint for advisors →</a>
         </div>
 
         <div class="who-panel" data-panel="2">
@@ -117,7 +117,7 @@
             <li>DAF giving through DAFpay, with payment readiness tracked for each sponsor</li>
             <li>A fundraising CRM and reporting in one place</li>
           </ul>
-          <a href="/funds/" class="who-panel-cta" aria-label="Learn more about Blueprint for funds and fundraising partners">Learn more →</a>
+          <a href="/funds/" class="who-panel-cta">Blueprint for funds →</a>
         </div>
 
         <div class="who-panel" data-panel="3">
@@ -127,7 +127,7 @@
             <li>A path into Waterways, pooled funds and open calls</li>
             <li>Support with your DAF donor strategy</li>
           </ul>
-          <a href="/community-stewards/" class="who-panel-cta" aria-label="Learn more about Blueprint for community stewards">Learn more →</a>
+          <a href="/community-stewards/" class="who-panel-cta">Blueprint for community stewards →</a>
         </div>
 
         <div class="who-panel" data-panel="4">
@@ -137,7 +137,7 @@
             <li>Waterways curated by your network</li>
             <li>Training for cohorts and member organizations</li>
           </ul>
-          <a href="/ecosystem-builders/" class="who-panel-cta" aria-label="Learn more about Blueprint for ecosystem builders">Learn more →</a>
+          <a href="/ecosystem-builders/" class="who-panel-cta">Blueprint for ecosystem builders →</a>
         </div>
       </div>
     </div>
@@ -146,9 +146,6 @@
     <div class="who-right">
       <div class="who-panel-img-wrap">
         <img id="who-img" src="/assets/images/rock-stacking.png" alt="Stacked river stones representing balance and intentional capital stewardship">
-        <div class="who-panel-quote">
-          <p id="who-quote">Your grantees join Blueprint as part of their relationship with you, with their own workspace and a path to aligned co-funders.</p>
-        </div>
       </div>
     </div>
 
@@ -355,8 +352,6 @@
     const panels = document.querySelectorAll('.who-panel');
     const mobileSelect = document.getElementById('who-mobile-select');
     const img      = document.getElementById('who-img');
-    const quote    = document.getElementById('who-quote');
-    const headline = document.getElementById('who-headline');
     const compactLabelsMq = window.matchMedia('(max-width: 640px)');
 
     const data = [
@@ -400,14 +395,11 @@
         mobileSelect.value = String(idx);
       }
 
-      headline.textContent = data[idx].title;
-
       // Swap image with a quick fade
       img.classList.add('is-swapping');
       setTimeout(() => {
         img.src = data[idx].src;
         img.alt = data[idx].alt;
-        quote.textContent = data[idx].quote;
         img.classList.remove('is-swapping');
       }, 180);
     }
@@ -437,7 +429,7 @@
 
 </script>
 
-<script src="/assets/js/main.js?v=20261214e"></script>
+<script src="/assets/js/main.js?v=20261214f"></script>
 <script src="https://cdn.jsdelivr.net/npm/marquee3000@1.1.1/marquee3k.min.js"></script>
 <script>
   window.addEventListener('load', function() {

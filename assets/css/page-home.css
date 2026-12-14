@@ -1458,3 +1458,16 @@
 .portfolio-grid .fund-link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
 .portfolio-grid .fund-link:focus-visible { outline: none; }
 .portfolio-grid .fund-card:has(.fund-link:focus-visible) { outline: 2px solid var(--blue-primary); outline-offset: 3px; }
+
+/* Who it's for: one fixed headline, tabs sized to their labels, site-standard button, aligned bullets. */
+.who-tabs-headline { font-weight: 300; letter-spacing: -0.02em; line-height: 1.08; }
+.who-tabs-headline em { font-style: italic; color: var(--blue-primary); }
+.who-tabs-nav { display: inline-flex; width: auto; max-width: 100%; }
+.who-tab { width: auto; padding: 8px 18px; overflow: visible; }
+.who-panel-bullets li { line-height: 24px; padding-left: 24px; }
+.who-panel-bullets li::before { top: 0; line-height: 24px; font-size: 15px; }
+.who-panel-cta { background: var(--blue-primary); border-radius: 4px; font-size: 14px; padding: 14px 28px; }
+.who-panel-cta:hover { background: var(--soil); }
+@media (max-width: 1280px) {
+  .who-tab { padding: 7px 12px; }
+}
