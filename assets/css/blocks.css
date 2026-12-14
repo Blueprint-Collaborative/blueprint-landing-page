@@ -149,12 +149,3 @@
 .cta-section .btn-hero-primary:hover { background: #fff; color: var(--soil); }
 .cta-section .btn-hero-ghost { color: #fff; border-color: rgba(255,255,255,0.4); }
 .cta-section .btn-hero-ghost:hover { border-color: #fff; color: #fff; }
-/* How It Works already has a dark band right above its CTA, so keep that CTA light. */
-.hiw-partners + .cta-section { background: var(--mist); }
-.hiw-partners + .cta-section .section-label { color: var(--blue-primary) !important; }
-.hiw-partners + .cta-section .section-label::before { background: var(--blue-primary); }
-.hiw-partners + .cta-section .section-title { color: var(--soil); }
-.hiw-partners + .cta-section .section-title em { color: var(--blue-primary); }
-.hiw-partners + .cta-section .section-body { color: rgba(4,18,46,0.6); }
-.hiw-partners + .cta-section .btn-hero-primary { background: var(--blue-primary); color: #fff; }
-.hiw-partners + .cta-section .btn-hero-primary:hover { background: var(--soil); color: #fff; }

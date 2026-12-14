@@ -578,3 +578,12 @@ footer {
   .hiw-closing-text { font-size: 17px; }
   .footer-top { grid-template-columns: 1fr; }
 }
+
+/* DAF sponsors: one centered column on white between the navy commitments and the navy CTA. */
+.hiw-partners { background: var(--white); padding: 104px 48px; }
+.hiw-partners-inner { display: block; max-width: 760px; text-align: center; }
+.hiw-partners .col-label { justify-content: center; }
+.hiw-partners-headline { color: var(--soil); }
+.hiw-partners-body { color: rgba(4,18,46,0.62); }
+.hiw-partners-cta { color: var(--blue-primary); border-bottom-color: rgba(7,58,160,0.3); }
+.hiw-partners-cta:hover { color: var(--soil); border-color: var(--soil); }
