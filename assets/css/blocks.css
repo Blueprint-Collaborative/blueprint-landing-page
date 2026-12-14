@@ -122,3 +122,10 @@
 .bp-wcard:hover .bp-link { text-decoration: underline; }
 .bp-wcard .bp-link:focus-visible { outline: none; }
 .bp-wcard:has(.bp-link:focus-visible) { outline: 2px solid var(--blue-primary); outline-offset: 3px; }
+
+/* "Why it matters" paired with a side note card (Ecosystem Builders, Funds). */
+.why-grid:has(.why-callout--note) { align-items: center; }
+.why-callout--note .why-callout-headline { font-size: 28px; font-weight: 400; line-height: 1.2; margin-bottom: 14px; }
+.why-callout--note .why-callout-headline em { font-style: italic; color: var(--blue-primary); }
+.why-callout--note .why-callout-body { font-size: 16px; font-weight: 300; line-height: 1.7; color: rgba(4,18,46,0.65); margin: 0; }
+.why-callout--note .bp-btn { margin-top: 24px; }
