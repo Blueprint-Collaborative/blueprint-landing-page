@@ -1442,3 +1442,17 @@
 .bp-section.home-practice { padding-bottom: 56px; }
 .home-practice .bp-stats { border-bottom: 1px solid rgba(4,18,46,0.1); }
 .portfolio { padding-top: 56px; }
+
+/* Closing flow: stats on white -> Waterways on a mist band with white cards -> navy closing CTA. */
+.portfolio { background: var(--mist); padding-top: 96px; padding-bottom: 96px; }
+.bp-section.home-practice { padding-bottom: 96px; }
+.portfolio-grid .fund-card { background: var(--white); }
+.portfolio-more-link:hover { background: var(--white); }
+.cta-section { background: var(--blue-navy-soft); padding: 112px 48px; }
+.cta-section .section-label { color: var(--blue-bright) !important; }
+.cta-section .section-label::before { background: var(--blue-bright); }
+.cta-inner .section-title { color: #fff; }
+.cta-inner .section-title em { color: var(--blue-bright); }
+.cta-inner .section-body { color: rgba(255,255,255,0.75); }
+.cta-section .btn-hero-primary { background: var(--blue-bright); color: var(--soil); }
+.cta-section .btn-hero-primary:hover { background: #fff; color: var(--soil); }
