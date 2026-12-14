@@ -123,3 +123,6 @@ nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; a
   }
 }
 [hidden] { display: none !important; }
+
+/* No one-word last lines: browsers that support it rebalance the last lines of paragraphs. */
+p, li { text-wrap: pretty; }
