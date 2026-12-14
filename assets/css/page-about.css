@@ -430,3 +430,13 @@
   .about-story--solo .story-points { grid-template-columns: 1fr; }
 }
 .about-story--solo .story-point { margin: 0; background: var(--white); border: 1px solid rgba(7,58,160,0.1); border-radius: 10px; padding: 28px 30px; }
+
+/* Flow: split hero (text | photo) -> centered mission on white -> split Waterways (photo | text). */
+.about-story--solo, .about-story--solo .about-story-content { background: var(--white); }
+@media (min-width: 1025px) {
+  .about-hero-inner { padding-left: max(48px, calc(50vw - 600px)); max-width: none; }
+  .about-story--reverse .about-story-content { padding-left: 72px; padding-right: max(48px, calc(50vw - 600px)); }
+}
+/* Alternate the rest: Ownership white, Team mist (white cards), Partners white (mist card), navy CTA. */
+.ownership { background: var(--white); min-height: 0; }
+.bp-section--white .about-alliance { background: var(--mist); }
