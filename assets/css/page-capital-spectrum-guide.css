@@ -500,3 +500,8 @@ footer { background: var(--mist); border-top: 1px solid rgba(4,18,46,0.07); }
   .footer-bottom { flex-direction: column; gap: 12px; padding: 20px 24px; text-align: center; }
   .cta-buttons { flex-direction: column; align-items: center; }
 }
+
+/* Hero: centered, like the other resource pages, so the copy doesn't sit off to the left of an empty half. */
+.csg-hero-inner { max-width: 1000px; text-align: center; }
+.csg-hero .csg-eyebrow { justify-content: center; }
+.csg-hero-deck { margin-left: auto; margin-right: auto; }
