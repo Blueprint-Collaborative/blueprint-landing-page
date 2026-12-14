@@ -396,3 +396,24 @@
     .editorial-quote { font-size: 24px; }
     .about-story-body { font-size: 15px; }
   }
+
+/* Partners: text beside an alliance card, then a navy closing band. */
+.about-partners { display: grid; grid-template-columns: 1.1fr 1fr; gap: 72px; align-items: center; }
+.about-partners .bp-title { margin-bottom: 20px; }
+.about-alliance { display: block; background: var(--white); border: 1px solid rgba(7,58,160,0.12); border-radius: 10px; padding: 36px 36px 32px; text-decoration: none; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
+.about-alliance:hover { transform: translateY(-3px); box-shadow: 0 14px 36px rgba(4,18,46,0.08); border-color: rgba(7,58,160,0.22); }
+.about-alliance:hover .bp-link { text-decoration: underline; }
+.about-alliance-list { list-style: none; padding: 0; margin: 6px 0 24px; }
+.about-alliance-list li { font-family: var(--font-serif); font-size: 26px; font-weight: 400; color: var(--soil); padding: 12px 0; border-bottom: 1px solid rgba(4,18,46,0.08); }
+.about-alliance-list li:last-child { border-bottom: none; }
+@media (max-width: 860px) {
+  .about-partners { grid-template-columns: 1fr; gap: 40px; }
+}
+.cta-section { background: var(--blue-navy-soft); border-top: none; }
+.cta-section .section-label { color: var(--blue-bright) !important; }
+.cta-section .section-label::before { background: var(--blue-bright); }
+.cta-inner .section-title { color: #fff; }
+.cta-inner .section-title em { color: var(--blue-bright); }
+.cta-inner .section-body { color: rgba(255,255,255,0.75); }
+.cta-section .btn-hero-primary { background: var(--blue-bright); color: var(--soil); }
+.cta-section .btn-hero-primary:hover { background: #fff; color: var(--soil); }
