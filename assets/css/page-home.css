@@ -1429,3 +1429,16 @@
 /* Keep each Waterway card's link on the same baseline. */
 .portfolio-grid .fund-card:not(.fund-card-stats) { display: flex; flex-direction: column; }
 .portfolio-grid .fund-card:not(.fund-card-stats) .fund-card-footer { margin-top: auto; }
+
+/* Waterways: fit the cards to the content width as separate cards, with a plain link to the full list. */
+.portfolio-grid { max-width: 1100px; margin: 40px auto 0; gap: 16px; }
+.portfolio-grid .fund-card { border-radius: 10px; border: 1px solid rgba(7,58,160,0.1); padding: 36px 32px 32px; }
+.portfolio-grid .fund-card-footer { justify-content: flex-start; }
+.portfolio-more { text-align: center; margin-top: 40px; }
+.portfolio-more-link { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: var(--soil); text-decoration: none; padding: 13px 28px; border: 1px solid rgba(4,18,46,0.25); border-radius: 4px; transition: border-color 0.2s, background 0.2s; }
+.portfolio-more-link:hover { border-color: var(--soil); background: var(--mist); }
+
+/* In practice -> Waterways: both white, so close the stats band and halve the gap between them. */
+.bp-section.home-practice { padding-bottom: 56px; }
+.home-practice .bp-stats { border-bottom: 1px solid rgba(4,18,46,0.1); }
+.portfolio { padding-top: 56px; }
