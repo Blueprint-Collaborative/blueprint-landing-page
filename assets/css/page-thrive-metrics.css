@@ -290,6 +290,16 @@
 .tm-btn-ghost { background: transparent; color: var(--soil); border-color: var(--soil); }
 .tm-btn-ghost:hover { background: var(--soil); color: var(--white); }
 
+/* ── FRAMEWORK PDF LINKS ── */
+.tm-hero-actions { margin-top: 36px; }
+.tm-doc-note { margin-top: 24px; }
+.tm-doc-link { color: var(--sand); text-decoration: none; white-space: nowrap; font-weight: 500; }
+.tm-doc-link:hover { color: var(--white); }
+.tm-cta p.tm-cta-note { font-size: 13px; color: var(--tm-muted); margin: 24px auto 0; line-height: 1.7; }
+.tm-cta-note a { white-space: nowrap; color: var(--tm-text); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--tm-line); }
+.tm-cta-note a:hover { color: var(--soil); text-decoration-color: currentColor; }
+.tm-cta-note span { margin: 0 8px; }
+
 /* ── FOOTER (same as other pages) ── */
 footer { background: var(--mist); border-top: 1px solid rgba(4,18,46,0.07); }
 .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; padding: 64px 48px; max-width: 1400px; margin: 0 auto; }
