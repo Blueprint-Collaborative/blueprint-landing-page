@@ -9,7 +9,7 @@ var NAV_HTML = `<nav>
     </li>
     <li>
       <button class="nav-dropdown-trigger" onclick="toggleDropdown('dd-serve')">
-        Who we serve
+        Our communities
         <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4l4 4 4-4"/></svg>
       </button>
       <div class="nav-dropdown" id="dd-serve">
